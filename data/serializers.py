@@ -5,3 +5,18 @@ class UserSerializer(serializers.ModelSerializer):
     class Meta:
         model = User
         fields = ('__all__')
+
+
+
+
+class CreateUserSerializers(serializers.ModelSerializer):
+    class Meta:
+        model = User
+        fields = ('name', 'age')
+
+
+class UpdateUserSerializer(serializers.ModelSerializer):
+
+    class Meta:
+        model = User
+        fields = '__all__'
